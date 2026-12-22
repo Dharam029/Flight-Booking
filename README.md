@@ -40,7 +40,7 @@ A full-stack flight booking web application for searching, booking, and managing
 ## Project structure
 
 ```
-Flight-Management-System/
+Flight-Booking/
 ├── backend/
 │   ├── server.js              # API entry point
 │   ├── setup-db.js            # Create tables & admin user
@@ -73,8 +73,8 @@ Flight-Management-System/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Dharam029/Flight-Management-System.git
-cd Flight-Management-System
+git clone https://github.com/Dharam029/Flight-Booking.git
+cd Flight-Booking
 ```
 
 ### 2. Backend setup
